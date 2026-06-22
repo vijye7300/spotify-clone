@@ -1,0 +1,264 @@
+body{
+  background-color: black;
+  color: white;
+  margin: 0;
+  overflow: hidden;
+}
+.main{
+  display: flex;
+  height: 100vh;
+  padding: 0.5rem;
+}
+.sidebar{
+  background-color: black;
+  width: 350px;
+  border-radius: 1rem;
+  margin-right: 0.5rem;
+}
+.main-content{
+  background-color: #121212;
+  flex: 1;
+  overflow: auto;
+  border-radius: 1rem;
+  padding: 0 1.5rem 0 1.5rem;
+}
+.music-player{
+  background-color: black;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  height: 72px;
+}
+a{
+  text-decoration: none;
+  color: white;
+}
+.nav{
+  background-color: #121212;
+  border-radius: 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100px;
+  padding: 0.5rem 0.75rem;
+}
+.nav-option{
+  line-height: 2.5rem;
+  opacity: 0.7;
+  padding: 0.5rem 0.75rem;
+}
+
+.nav-option:hover{
+  opacity: 1;
+
+}
+
+.nav-option{
+  font-size: 1.25rem;
+}
+
+.nav-option a {
+  font-size: 1.50rem;
+  margin-left: 1rem;
+}
+.library{
+  background-color: #121212;
+  height: 100%;
+  border-radius: 1rem;
+  margin-top: 0.5rem;
+  padding: 0.5rem 0.75rem;
+}
+.option{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.icon{
+  font-size: 1.25rem;
+  display: flex;
+}
+
+.icon i {
+  opacity: 0.7;
+  margin-right: 1rem;
+}
+
+.icon i:hover{
+  opacity: 1;
+}
+
+.boxis{
+  height: 8rem;
+  background-color: #232323;
+  border-radius: 0.75rem;
+  margin: 0.75rem 0 1.75rem 0;
+  padding: 0.75rem 1rem;
+}
+
+.box-p1 {
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+
+.box-p2 {
+  font-size: 0.90rem;
+  opacity: 0.8;
+}
+.badge{
+  background-color: white;
+  border: none;
+  border-radius: 100px;
+  padding: 0.25rem 1rem;
+  font-weight: 700;
+  margin-top; 0.5rem:
+  height: 2.50rem;
+  width: fit-content;
+}
+
+.sticky-nev{
+  position: sticky;
+  top: 0;
+  background-color: #121212;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0 1rem 0 ;
+  z-index: 10;
+}
+
+.sticky-nev-icon{
+  margin-left: 0.75rem;
+}
+
+.sticky-nev-option{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.nev-item{
+  margin-right: 1rem;
+}
+
+.dark-badge{
+  background-color: black;
+  color: white;
+}
+
+@media (max-width: 1000px) {
+  .hide {
+    display: none;
+  }
+}
+
+.card{
+  background-color: #232323;
+  width: 165px;
+  border-radius: 0.5rem;
+  padding: 0.75rem;
+  margin: 1rem;
+  margin-top: 1rem;
+
+}
+
+.cards-contaner{
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.card-img{
+  width: 100%;
+  border-radius: 0.5rem;
+}
+
+.card-titel{
+  font-weight: 700;
+}
+
+.card-info {
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+
+.footer{
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+
+.line{
+  width: 90%;
+  height: 30%;
+  border-top: 2px solid white;
+  opacity: 0.4;
+}
+
+.music-player{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.albam{
+  width: 25%;
+}
+
+.player{
+  width: 50%;
+  text-align: center;
+  
+}
+
+.cantron{
+  width: 25%;
+}
+
+.progras-bar{
+  width: 60%;
+}
+
+.player-bar{
+  font-weight: 600;
+}
+
+.player-centrol-item{
+  height: 1rem;
+  font-size: 1.25rem;
+  margin-right: 1.75rem;
+  opacity: 0.7;
+}
+
+.player-centrol-item:hover{
+  opacity: 1;
+}
+
+
+
+
+.albam-img {
+  display: flex;
+  height: 100%;;
+}
+
+.albam{
+  display: flex;
+  margin: 1.50rem;
+}
+.albam-text-p1{
+  font-size: 1rem;
+}
+.albam-text-p2{
+  font-size: 0.80rem;
+  opacity: 0.7;
+}
+.albam-text{
+  padding: 1rem 0 1rem 0;
+
+}
+
+.cantron{
+  test-aling="content: ;"
+}
